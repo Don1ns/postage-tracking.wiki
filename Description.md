@@ -1,0 +1,1 @@
+A web application that allows postal items. The system registers postal items (_letters, parcels, parcels, postcards_) and their movement. It is also possible to receive information about the movement by mail. You can interact with the application using the _Swagger UI_.
